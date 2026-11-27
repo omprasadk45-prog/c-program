@@ -168,7 +168,7 @@ int main(){
    return 0;
 }*/
 
-#include <stdio.h>
+/*#include <stdio.h>
 int main(){
     char str[]="HELLO";
     int i=0;
@@ -177,4 +177,29 @@ int main(){
         i++;
     }
     return 0;
+}*/
+
+// string length without (strlen)
+/* #include <stdio.h>
+int main(){
+    char str[100];
+    int i=0;
+    int strlen=0;
+    printf("enter the string:-");
+    fgets(str,sizeof(str),stdin);
+    while(str[i]!='\0'){
+        strlen++;
+        i++;
+    }
+    printf("the length of the string is:-%d\n",strlen-1);
+    printf("THANK YOU COME AGAIN");
+    return 0;
+    }
+*/
+
+#include <stdio.h>
+int main(){
+    int i;
+    char str[100];
+    printf("enter the ")
 }

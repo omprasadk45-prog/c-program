@@ -75,6 +75,115 @@ int main(){
     return 0;
 }*/
 
+// cs assignment
+// 1)
+/*#include <stdio.h>
+int main(){
+    int i;
+    int num[5]={10,20,30,40,50};
+    int *ptr;
+    ptr=num;
+    for(i=0;i<5;i++){
+        printf("the value of the index:%d\n the adddress of the index:%x\n",*(ptr+i),&num);
+    }
+    return 0;
+}*/
+
+// 2)
+
+/*#include <stdio.h>
+int main(){
+    int num,i;
+    int divisors[100];
+    int count=0;
+    printf("enter the number ");
+    scanf("%d",&num);
+    for(i=1;i<=num;i++){
+        if(num%i==0){
+            divisors[count]=i;
+            count++;
+            }
+        }
+    for(i=0;i<count;i++){
+        printf("divisors:%d\n",divisors[i]);
+    }
+    return 0;
+}*/
+
+
+// 5)
+/*#include <stdio.h>
+int main(){
+    char original[100],result[100];
+    char target;
+    int i=0,j=0;
+    printf("enter the string: ");
+    fgets(original,sizeof(original),stdin);
+    printf("enter the charecter to be removed:");
+    scanf("%c",&target);
+    while(original[i]!='\0'){
+        if(original[i]!=target){
+            result[j]=original[i];
+            j++;
+        }
+        i++;
+    }
+    result[j]='\0';
+    printf("resulting string:%s",result);
+    return 0;
+}*/
+
+// 4)magic indexZ
+
+/*#include <stdio.h>
+int main(){
+    int i,n,j=0;
+    int arr[100];
+    int final[100];
+    printf("enter the number of elements in an array:");
+    scanf("%d",&n);
+    for(i=0;i<n;i++){
+        printf("enter the element%d:",i);
+        scanf("%d",&arr[i]);
+    }
+    for(i=0;i<n;i++){
+        if(arr[i]==i){
+            final[j]=arr[i];
+            j++;
+        }
+    }
+    if(j!=NULL){
+        printf("the magic index is/are:\n");
+        for(i=0;i<j;i++){
+            printf("%d\n",final[i]);
+        }
+    }
+    else{
+        printf("there are no magic indexes");
+    }
+        return 0;
+    }*/
+
+//8)
+#include <stdio.h>
+#include <string.h>
+int main(){
+    char str1[100],str2[100],str3[100],str4[100];
+    printf("enter the string 1:\n");
+    fgets(str1,sizeof(str1),stdin);
+    printf("enter the string 2:\n");
+    fgets(str2,sizeof(str2),stdin);
+    printf("enter the string 3:\n");
+    fgets(str3,sizeof(str3),stdin);
+    strcat(str1,str2);
+    if(strcmp(str1,str3)==0){
+        printf("MISSION SUCCESS");
+    }
+    else{
+        printf("MISSION FAIL!");
+    }
+return 0;
+}
 
 
 
